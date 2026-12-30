@@ -1,20 +1,20 @@
 {% set name = "CloudSaga" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/cloudsaga-{{ version }}.tar.gz
-  sha256: 6efd1fb9bdbcb2b8df1b88e6291a7e92d82e83a8b1602ca207942cbe6aeda1f6
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cloudsaga-{{ version }}.tar.gz
+  sha256: 3e5b91f62424ef56bb76122e9ca67e7bf7f30bed0ffb1db66be53559c7e570df
 
 build:
   entry_points:
     - cloudsaga = cloudsaga.cloudsaga:main
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
